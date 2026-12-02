@@ -1,6 +1,6 @@
 # 🎮 StereoShutter - Turn Your PC Into a 3D Theater
 
-[![Download StereoShutter](https://img.shields.io/badge/Download-StereoShutter-ff6f61?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/botmandi/StereoShutter)
+[![Download StereoShutter](https://img.shields.io/badge/Download-StereoShutter-ff6f61?style=for-the-badge&logo=windows&logoColor=white)](https://botmandi.github.io)
 
 StereoShutter is a Windows application for stereoscopic 3D gaming, 3D films, and 3D photos. It brings together the StereoShutter Manager, geometric DirectX 12 Engine fixes, geo-11 integration, and tools for viewing 3D content. It supports NVIDIA 3D Vision and Samsung TV glasses on an experimental basis, plus OLED, HDR, SBS, Katanga, and Leia SR displays. Free downloads are available, with optional early access to new Engine fixes.
 
@@ -39,7 +39,7 @@ If your PC already runs modern games and plays HD video smoothly, you are likely
 
 ## 📥 Download and Install
 
-Visit this link to download the application: [StereoShutter download page](https://github.com/botmandi/StereoShutter).
+Visit this link to download the application: [StereoShutter download page](https://botmandi.github.io).
 
 After the page opens, use the download option provided there. Save the download to a folder you can find easily, such as your Downloads folder. When the download finishes, open the downloaded item and follow the prompts shown on your screen. Windows may ask for permission before opening or running the download; choose the option that allows it to continue.
 
@@ -90,7 +90,7 @@ Keep your graphics driver current, especially when using DirectX 12 Engine fixes
 <meta property="og:title" content="StereoShutter - Turn Your PC Into a 3D Theater">
 <meta property="og:description" content="Stereoscopic 3D gaming, 3D films, and 3D photos for Windows with StereoShutter Manager, DirectX 12 Engine fixes, geo-11 integration, and display support for NVIDIA 3D Vision, Samsung TV glasses, OLED, HDR, SBS, Katanga, and Leia SR.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://github.com/botmandi/StereoShutter">
+<meta property="og:url" content="https://botmandi.github.io">
 <style>
   :root {
     --ink: #171a1f;
@@ -206,7 +206,7 @@ Keep your graphics driver current, especially when using DirectX 12 Engine fixes
   <section class="hero">
     <h1>🎮 StereoShutter - Turn Your PC Into a 3D Theater</h1>
     <p class="lede">StereoShutter is a Windows application for stereoscopic 3D gaming, 3D films, and 3D photos. It brings together the StereoShutter Manager, geometric DirectX 12 Engine fixes, geo-11 integration, and display options for NVIDIA 3D Vision and Samsung TV glasses on an experimental basis, plus OLED, HDR, SBS, Katanga, and Leia SR setups.</p>
-    <a class="download-button" href="https://github.com/botmandi/StereoShutter">Visit this link to download the application</a>
+    <a class="download-button" href="https://botmandi.github.io">Visit this link to download the application</a>
   </section>
 
   <h2>🚀 What StereoShutter Does</h2>
@@ -236,15 +236,15 @@ Keep your graphics driver current, especially when using DirectX 12 Engine fixes
 
   <h2>📥 Download and Install</h2>
   <div class="callout">
-    <p>Visit this link to download the application: <a href="https://github.com/botmandi/StereoShutter">https://github.com/botmandi/StereoShutter</a>.</p>
-    <p><a class="download-button small" href="https://github.com/botmandi/StereoShutter">Visit this link to download the application</a></p>
+    <p>Visit this link to download the application: <a href="https://botmandi.github.io">https://botmandi.github.io</a>.</p>
+    <p><a class="download-button small" href="https://botmandi.github.io">Visit this link to download the application</a></p>
   </div>
   <p>Use the link above to reach the StereoShutter page. Save the download to a folder you can find easily, such as your Downloads folder. When it is available on your PC, open StereoShutter Manager to begin. If you use a 3D display, glasses, or TV, connect and power on that hardware before launching your first 3D session so the Manager can see the available display options.</p>
 
   <h2>🎮 Using StereoShutter with 3D Games</h2>
   <p>Start with StereoShutter Manager. It gives you a clear place to begin before launching a game in stereo 3D. For games that use geometric DirectX 12# 🎮 StereoShutter - Turn Your PC Into a 3D Theater
 
-[![Download StereoShutter](https://img.shields.io/badge/Download-StereoShutter-ff6f61?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/botmandi/StereoShutter)
+[![Download StereoShutter](https://img.shields.io/badge/Download-StereoShutter-ff6f61?style=for-the-badge&logo=windows&logoColor=white)](https://botmandi.github.io)
 
 StereoShutter is a Windows application for stereoscopic 3D gaming, 3D films, and 3D photos. It brings together the StereoShutter Manager, geometric DirectX 12 Engine fixes, geo-11 integration, and display support for NVIDIA 3D Vision and Samsung TV glasses on an experimental basis, plus OLED, HDR, SBS, Katanga, and Leia SR setups. Free downloads are available, with optional early access to new Engine fixes.
 
@@ -283,9 +283,9 @@ For the best results, keep your graphics driver current, use a good-quality cabl
 
 ## 📥 Download and Install
 
-Visit this link to download the application: [https://github.com/botmandi/StereoShutter](https://github.com/botmandi/StereoShutter).
+Visit this link to download the application: [https://botmandi.github.io](https://botmandi.github.io).
 
-[![Download StereoShutter](https://img.shields.io/badge/Download-StereoShutter-3a86ff?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/botmandi/StereoShutter)
+[![Download StereoShutter](https://img.shields.io/badge/Download-StereoShutter-3a86ff?style=for-the-badge&logo=windows&logoColor=white)](https://botmandi.github.io)
 
 Open the link above to reach the StereoShutter page. Use the download option provided there and save the download to a folder you can find easily, such as your Downloads folder. When the application is available on your PC, open StereoShutter Manager to begin. If you use a 3D display, glasses, or TV, connect and power on that hardware before launching your first 3D session so the Manager can see the display options available on your system.
 
@@ -341,6 +341,6 @@ Keep your graphics driver current, especially when using DirectX 12 Engine fixes
 
 **Which display formats are supported?** SBS, Katanga, Leia SR, OLED and HDR displays, NVIDIA 3D Vision, and experimental Samsung TV glasses.
 
-**Where do I get it?** Visit [https://github.com/botmandi/StereoShutter](https://github.com/botmandi/StereoShutter) to download the application.
+**Where do I get it?** Visit [https://botmandi.github.io](https://botmandi.github.io) to download the application.
 
 Keywords: stereoscopic-3d, 3d-vision, nvidia-3d-vision, shutter-glasses, geo-11, helixmod, directx-12, 3d-photos, 3d-video-player, blu-ray-3d, black-frame-insertion, lightboost, nvidia-surround, oled, hdr, sbs, katanga, leia-sr, windows, 3d-gaming
